@@ -1,11 +1,11 @@
 {
-    "version":  "0.9.23",
-    "notes":  "- VORP is now free for everyone. No plans, no upgrades.\n- VORP is now open source.\n- VORP now asks before letting a friend type in your shared Claude terminal.\n- VORP now asks before Claude sends a file for you.\n- Files that could run programs now open in their folder instead.\n- Lots of security fixes.",
-    "pub_date":  "2026-12-04T09:32:35Z",
+    "version":  "1.0.0",
+    "notes":  "- VORP 1.0 is here!\n- Free for everyone. No plans, no upgrades.\n- VORP is now open source.\n- VORP asks before letting a friend type in your shared Claude terminal.\n- VORP asks before Claude sends a file for you.\n- Files that could run programs now open in their folder instead.\n- Lots of security fixes.",
+    "pub_date":  "2026-12-04T09:42:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWDFEeFhIVTI2dTkycGk4NDBmYXRVaC9wYm5HYjM4b3l3dnFnMGhuOENsODJsL0ZwSnJTcjJxVklqVnJ1NUV1c2tWV0FkV21FTDJ3TUZLSk9zV29Qei9yM1o0cFVWMWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2OTM4CWZpbGU6Vk9SUF8wLjkuMjNfeDY0LXNldHVwLmV4ZQpuMlExWUhEb2dDWjJieEkvKzZIR2F5em5Ld3h6S0o0T3pBWXA5SGlQNlBHdUs1YnBGaTNEdzFXRHJzaXRidENRSmttVC9OaUdNZy95WjQxRjJiTXRCQT09Cg==",
-                                             "url":  "https://github.com/Project-VORP/vorp-releases/releases/download/v0.9.23/VORP_0.9.23_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWDFEeFhIVTI2dXp4S1N2R3ZDSzBTUnNtNVR1aGNZemN2V09tU2R2K2RmRWtXc3BteTVtVTQyUW5zRXUzK0tlMU9JZDREbVJ0Y1N4NWRDbFdRN2VBaXJsdHY3K2h2SHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU3NTM0CWZpbGU6Vk9SUF8xLjAuMF94NjQtc2V0dXAuZXhlCk1QcHhzVHFmQ0VYWlAzWVNmVE1XYnVsMk5Ualp2SjFZWlRJc0tlZUdjcFQ5blMxYkxidS9qRHp2aWZFWERTZ0NQT2s3YzFkWUFiZkdjNmxnNzdZUEJBPT0K",
+                                             "url":  "https://github.com/Project-VORP/vorp-releases/releases/download/v1.0.0/VORP_1.0.0_x64-setup.exe"
                                          }
                   }
 }
